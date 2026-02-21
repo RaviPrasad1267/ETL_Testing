@@ -56,14 +56,11 @@ my_list.append(9)
 # 11. copy() --->Creates shallow copy
 # new_list = lst.copy()
 # Method 1
+
+
 list1 = [1, 2, 3, 4, 5, 2, 3, 45, 12, 3, 4]
 # OutPut : {1: 1, 2: 2, 3: 3, 4: 2, 5: 1, 45: 1, 12: 1}
 
-result = {}
-for item in list1:
-    result[item] = result.get(item, 0) + 1
-
-print(result)
 
 # Method 2
 
@@ -72,6 +69,11 @@ from collections import Counter
 list1 = [1, 2, 3, 4, 5, 2, 3, 45, 12, 3, 4]
 result = dict(Counter(list1))
 
+# method 4
+finaloutput = {i: list1.count(i) for i in set(list1)}
+print(finaloutput)
+
+
 print(result)
 
 # Method 3
@@ -79,6 +81,9 @@ result3 = {}
 for i in set(list1):
     result3[i] = list1.count(i)
 print(result3)
+
+
+
 
 # 6. Difference: append() vs extend() (Interview Favorite)
 lst1 = [1, 2]

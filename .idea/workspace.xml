@@ -5,39 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f266ae7e-c13c-4920-b9b4-e85dd03528de" name="Changes" comment="testing file">
-      <change afterPath="$PROJECT_DIR$/Abstraction.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Arthmetic.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Constructor.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Dict1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Encapsulation.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Filter.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Filter1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Inheritance.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Input.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LambdaFunctions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lamdba1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/List1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Loops1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Map.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Map1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Polymorphism.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Readuce1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Reduce.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Set1.Py.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StringSlicing,py.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Stringfunctions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Tuple1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/if_ifelse_if_elseif.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/print.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonInterviewQA1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Try.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Control Flow.py" beforeDir="false" afterPath="$PROJECT_DIR$/Control Flow.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Functions.py" beforeDir="false" afterPath="$PROJECT_DIR$/Functions.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Interview.py" beforeDir="false" afterPath="$PROJECT_DIR$/Interview.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ListandListMethods.py" beforeDir="false" afterPath="$PROJECT_DIR$/ListandListMethods.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/StringSlicing.py" beforeDir="false" afterPath="$PROJECT_DIR$/StringSlicing.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dict1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Dict1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lamdba1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Lamdba1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/List1.py" beforeDir="false" afterPath="$PROJECT_DIR$/List1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PythonInterviewQA.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonInterviewQA.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Reduce.py" beforeDir="false" afterPath="$PROJECT_DIR$/Reduce.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Sample1.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Sample1.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Set1.Py.py" beforeDir="false" afterPath="$PROJECT_DIR$/Set1.Py.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Today_Topics.py" beforeDir="false" afterPath="$PROJECT_DIR$/Today_Topics.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/set.py" beforeDir="false" afterPath="$PROJECT_DIR$/set.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/string_fun.py" beforeDir="false" afterPath="$PROJECT_DIR$/string_fun.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,77 +42,80 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.Abstraction.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Arthmetic.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Constructor.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Control Flow.executor&quot;: &quot;Run&quot;,
-    &quot;Python.DBConnect.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Day-1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Day-2 Print (1).executor&quot;: &quot;Run&quot;,
-    &quot;Python.Day-2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Day2-Input.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Day2-TypeCon.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Day3-Arithmetic Op.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Dict.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Dict1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Encapsulation.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Examples.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Exceptions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.FileConce.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Filter.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Filter1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Functions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Inheritance.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Input.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Interview.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Keywordandidenti.executor&quot;: &quot;Run&quot;,
-    &quot;Python.LambdaFunctions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Lamdba1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.List1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ListandListMethods.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Loops.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Loops1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Map.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Map1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ModuleandPackages.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Nestedtuplesort.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Polymorphism.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Reduce.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Set1.Py.executor&quot;: &quot;Run&quot;,
-    &quot;Python.StringFun.executor&quot;: &quot;Run&quot;,
-    &quot;Python.StringSlicing,py.executor&quot;: &quot;Run&quot;,
-    &quot;Python.StringSlicing.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Stringfunctions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tuple.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tuple1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.calculator.executor&quot;: &quot;Run&quot;,
-    &quot;Python.factorial.executor&quot;: &quot;Run&quot;,
-    &quot;Python.fibnosisres.executor&quot;: &quot;Run&quot;,
-    &quot;Python.filterusinglambda.executor&quot;: &quot;Run&quot;,
-    &quot;Python.if_ifelse_if_elseif.executor&quot;: &quot;Run&quot;,
-    &quot;Python.listofelementspower.executor&quot;: &quot;Run&quot;,
-    &quot;Python.maxandsumoflistel.executor&quot;: &quot;Run&quot;,
-    &quot;Python.new.executor&quot;: &quot;Run&quot;,
-    &quot;Python.polindromecheck.executor&quot;: &quot;Run&quot;,
-    &quot;Python.primechec.executor&quot;: &quot;Run&quot;,
-    &quot;Python.print.executor&quot;: &quot;Run&quot;,
-    &quot;Python.reversestr.executor&quot;: &quot;Run&quot;,
-    &quot;Python.set.executor&quot;: &quot;Run&quot;,
-    &quot;Python.string_fun.executor&quot;: &quot;Run&quot;,
-    &quot;Python.sumofdigits.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tablewithuserinput.executor&quot;: &quot;Run&quot;,
-    &quot;Python.trangle.executor&quot;: &quot;Run&quot;,
-    &quot;Python.vowelscount.executor&quot;: &quot;Run&quot;,
-    &quot;Python.xpowery.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/MC/Desktop/Python Notes/etl_testing/Testing&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Abstraction.executor": "Run",
+    "Python.Arthmetic.executor": "Run",
+    "Python.Constructor.executor": "Run",
+    "Python.Control Flow.executor": "Run",
+    "Python.DBConnect.executor": "Run",
+    "Python.Day-1.executor": "Run",
+    "Python.Day-2 Print (1).executor": "Run",
+    "Python.Day-2.executor": "Run",
+    "Python.Day2-Input.executor": "Run",
+    "Python.Day2-TypeCon.executor": "Run",
+    "Python.Day3-Arithmetic Op.executor": "Run",
+    "Python.Dict.executor": "Run",
+    "Python.Dict1.executor": "Run",
+    "Python.Encapsulation.executor": "Run",
+    "Python.Examples.executor": "Run",
+    "Python.Exceptions.executor": "Run",
+    "Python.FileConce.executor": "Run",
+    "Python.Filter.executor": "Run",
+    "Python.Filter1.executor": "Run",
+    "Python.Functions.executor": "Run",
+    "Python.Inheritance.executor": "Run",
+    "Python.Input.executor": "Run",
+    "Python.Interview.executor": "Run",
+    "Python.Keywordandidenti.executor": "Run",
+    "Python.LambdaFunctions.executor": "Run",
+    "Python.Lamdba1.executor": "Run",
+    "Python.List1.executor": "Run",
+    "Python.ListandListMethods.executor": "Run",
+    "Python.Loops.executor": "Run",
+    "Python.Loops1.executor": "Run",
+    "Python.Map.executor": "Run",
+    "Python.Map1.executor": "Run",
+    "Python.ModuleandPackages.executor": "Run",
+    "Python.Nestedtuplesort.executor": "Run",
+    "Python.Polymorphism.executor": "Run",
+    "Python.PythonInterviewQA.executor": "Run",
+    "Python.Reduce.executor": "Run",
+    "Python.Set1.Py.executor": "Run",
+    "Python.StringFun.executor": "Run",
+    "Python.StringSlicing,py.executor": "Run",
+    "Python.StringSlicing.executor": "Run",
+    "Python.Stringfunctions.executor": "Run",
+    "Python.Try.executor": "Run",
+    "Python.TryTryTry.executor": "Run",
+    "Python.Tuple.executor": "Run",
+    "Python.Tuple1.executor": "Run",
+    "Python.calculator.executor": "Run",
+    "Python.factorial.executor": "Run",
+    "Python.fibnosisres.executor": "Run",
+    "Python.filterusinglambda.executor": "Run",
+    "Python.if_ifelse_if_elseif.executor": "Run",
+    "Python.listofelementspower.executor": "Run",
+    "Python.maxandsumoflistel.executor": "Run",
+    "Python.new.executor": "Run",
+    "Python.polindromecheck.executor": "Run",
+    "Python.primechec.executor": "Run",
+    "Python.print.executor": "Run",
+    "Python.reversestr.executor": "Run",
+    "Python.set.executor": "Run",
+    "Python.string_fun.executor": "Run",
+    "Python.sumofdigits.executor": "Run",
+    "Python.tablewithuserinput.executor": "Run",
+    "Python.trangle.executor": "Run",
+    "Python.vowelscount.executor": "Run",
+    "Python.xpowery.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/MC/Desktop/Python Notes/etl_testing/Testing"
   }
-}</component>
-  <component name="RunManager" selected="Python.Filter1">
+}]]></component>
+  <component name="RunManager" selected="Python.TryTryTry">
     <configuration name="Filter1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="practice" />
       <option name="ENV_FILES" value="" />
@@ -148,72 +130,6 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Filter1.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Functions" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="practice" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Functions.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="LambdaFunctions" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="practice" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/LambdaFunctions.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="Lamdba1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="practice" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Lamdba1.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -244,13 +160,79 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="PythonInterviewQA" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/PythonInterviewQA.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Try" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Try.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="TryTryTry" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/TryTryTry.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.TryTryTry" />
+        <item itemvalue="Python.PythonInterviewQA" />
+        <item itemvalue="Python.Try" />
         <item itemvalue="Python.Filter1" />
         <item itemvalue="Python.Map1" />
-        <item itemvalue="Python.Lamdba1" />
-        <item itemvalue="Python.LambdaFunctions" />
-        <item itemvalue="Python.Functions" />
       </list>
     </recent_temporary>
   </component>
@@ -286,8 +268,27 @@
       <option name="project" value="LOCAL" />
       <updated>1763817322878</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="testing file">
+      <option name="closed" value="true" />
+      <created>1769599594573</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1769599594573</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test" />

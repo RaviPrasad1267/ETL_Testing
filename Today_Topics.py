@@ -280,12 +280,9 @@ underscore(_).
     Common List Methods
     -------------------
     1.append()
-    2.insert()
-    syntax: list_name.insert(index, item)
-    3.remove()
-    syntax: list_name.remove(item)
-    4.pop()
-    syntax: list_name.pop(index)
+    2.insert() syntax: list_name.insert(index, item)
+    3.remove() syntax: list_name.remove(item)
+    4.pop() syntax: list_name.pop(index)
     5.sort() By defult: ASC
     6.reverse()
     syntax:
@@ -300,7 +297,7 @@ underscore(_).
     SYNTAX:
     [expression for item in iterable]
     [expression for item in iterable if condition]
-    [expression_if_true if condition else expression_if_false for item in iterable]
+    [true_value if condition else else_value for item in iterable]
 
     Tuple
     ✔ Basic tuple
@@ -365,6 +362,9 @@ A dictionary is a mutable, unordered collection of key–value pairs.
 1.2 Adding / Updating  d[NewKey]=Value or d.update({"NewKey": 30})
 1.3 Removing Items   # pop(),popitem() del d[] and clear
 1.4 How we can iterate Dict
+
+
+Python Date Functions ------Imporatantm
 
 Python - Day9
 --------------
@@ -484,10 +484,6 @@ Functions (methods) → behaviors the object can perform
 ✅ 4.Inheritance in Python (Complete Guide)
 ⭐ 1. Single Inheritance  : A child class inherits from one parent class.
 
-
-Python - Day12
---------------
-OOP Concepts Continue
 ✅ 3. __init__() Method (Constructor)
 ️✅ 4. Encapsulation
         4.1 Public   : public attributes → can be accessed anywhere

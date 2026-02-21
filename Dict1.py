@@ -29,6 +29,7 @@ print(student["marks"]["math"]) # 90
 # Using get method and d["key"]
 # 1️⃣ Using Key  ❌ Raises KeyError if key not found
 print(student["skills"])  # ["Python", "SQL"]
+print(student.get('skills'))  # ["Python", "SQL"]
 
 # 2️⃣ Using get() (Recommended)
 print(student.get("marks"))

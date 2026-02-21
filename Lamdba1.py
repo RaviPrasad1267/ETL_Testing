@@ -29,7 +29,8 @@ print("Evennumbers:",evennum)
 maxnum = [lambda a,b:a if a>b else b]
 # Q9️⃣ Sort list of tuples by second value
 data = [(1, 3), (4, 1), (2, 2)]
-print("sorttuple is:",sorted(data, key=lambda x: x[1]))
+sorted_val = sorted(data, key=lambda x: x[1])
+print("sorttuple is:",sorted_val)
 # Q1️⃣0️⃣ Sort dictionary by values
 d = {"a": 3, "b": 1, "c": 2} # output  [('b', 1), ('c', 2), ('a', 3)]
 dictvaluessort = sorted(d.items(), key=lambda x: x[1])
@@ -44,6 +45,18 @@ print("dict sorted by values:", dictvaluessort)
 list1 = [1,2,3,"Manju",6,7,"Nayana"]
 finaloutput = [i[::-1] if isinstance(i,str) else i for i in list1]
 print("Reversed :",finaloutput)
+
+# using for loop
+empty_list = []
+for i in list1:
+    if isinstance(i,str):
+        empty_list.append(i[::-1])
+    else:
+        empty_list.append(i)
+
+print("Reversed using for loop:",empty_list)
+
+
 
 
 

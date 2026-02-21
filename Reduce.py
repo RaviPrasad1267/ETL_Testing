@@ -13,7 +13,7 @@ result = reduce(lambda x, y: x + y, numbers)
 print("Sum of list value is:",result)
 
 
-#     🟩 2. Example: Product of List
+#  🟩 2. Example: Product of List
 
 numbers1 = [1, 2, 3, 4]
 
@@ -34,7 +34,3 @@ print("With intial value argument Sum of list value is:",result2)
 # 16 + 4= 20   # Final  output
 
 
-1. csv to csv file validation
-2. Csv to Oracle DB Table validation
-3. Same DB Two tables validation
-4. Source one DB and Target other DB two table validation

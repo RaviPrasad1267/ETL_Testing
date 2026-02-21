@@ -53,7 +53,7 @@ set1.pop()
 set2 = set1.copy()
 
 
-# Set Operations 1.union  = | 2. intersection + &  3. difference  + - 4.Symmetric difference =
+# Set Operations 1.union  = | 2. intersection = &  3. difference  = - 4.Symmetric difference = ^
 set_1 = {1,2,3,4}
 set_2 = {3,4,7,9}
 print("After union is:",set_1.union(set_2))  # Combines sets selmets remove the duplicates elements
